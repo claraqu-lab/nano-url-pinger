@@ -1,0 +1,12 @@
+# claraqu-lab local ignores (3d62da)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+.mypy_cache/
+coverage.xml
